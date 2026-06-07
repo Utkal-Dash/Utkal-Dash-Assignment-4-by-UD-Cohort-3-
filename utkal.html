@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jon Daniel - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        
+        <aside class="profile-card">
+            <div class="top-nav-tag">
+                <span class="icon-sparkle">✦</span> About Me
+            </div>
+            
+            <div class="vertical-tabs">
+                <span>Clients</span>
+                <span>Research</span>
+                <span class="active">Portfolio</span>
+                <span>Podcast</span>
+            </div>
+
+            <div class="profile-avatar-wrapper">
+                <div class="pink-circle"></div>
+                <div class="white-ring"></div>
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80" alt="Jon Daniel" class="profile-img">
+            </div>
+
+            <div class="profile-info">
+                <h1>I'm,<br>Jon<br>Daniel</h1>
+                <div class="email-container">
+                    <span class="email-text">inquiry@jondaniel.design</span>
+                    <span class="email-icon">✉</span>
+                </div>
+            </div>
+
+            <div class="portfolio-badge">
+                <svg viewBox="0 0 100 100" width="80" height="80">
+                    <path id="circlePath" d="M 50, 50 m -35, 0 a 35,35 0 1,1 70,0 a 35,35 0 1,1 -70,0" fill="transparent" />
+                    <text class="badge-text">
+                        <textPath href="#circlePath">MY DESIGN PORTFOLIO • 2026 •</textPath>
+                    </text>
+                </svg>
+                <div class="badge-center"></div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="main-header">
+                <h2 class="brand-title">Portfolio<sup>↗</sup></h2>
+            </header>
+
+            <div class="content-grid">
+                
+                <section class="card featured-card">
+                    <span class="corner-arrow">↗</span>
+                    <img src="https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=800&q=80" alt="Flamingo Art" class="featured-img">
+                    <button class="play-btn" aria-label="Play Video">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                    </button>
+                </section>
+
+                <section class="stats-card">
+                    <div class="stat-box teal-bg">
+                        <span class="corner-arrow-dark">↗</span>
+                        <div class="stat-number">251</div>
+                        <div class="stat-label">Projects</div>
+                    </div>
+                    <div class="stat-box purple-bg">
+                        <span class="corner-arrow">↗</span>
+                        <div class="stat-number">156</div>
+                        <div class="stat-label">Awards</div>
+                    </div>
+                </section>
+
+                <section class="card clients-card">
+                    <span class="corner-arrow">↗</span>
+                    <svg class="apple-logo" viewBox="0 0 170 170" fill="currentColor">
+                        <path d="M150.37 130.25c-2.45 5.66-5.35 10.87-8.71 15.66-4.58 6.53-8.33 11.05-11.22 13.56-4.48 4.12-9.28 6.23-14.42 6.35-3.69 0-8.14-1.05-13.32-3.18-5.19-2.12-9.97-3.17-14.34-3.17-4.58 0-9.49 1.05-14.75 3.17-5.26 2.13-9.5 3.24-12.74 3.35-4.34.13-9.13-1.92-14.36-6.13-3.57-2.8-7.4-7.53-11.48-14.2-7.29-12.04-12.15-25.93-14.58-41.67-1.54-10.3-1.46-19.82.25-28.56 1.71-8.74 5.21-15.86 10.47-21.37 5.27-5.51 11.58-8.3 18.93-8.38 3.82 0 8.44 1.15 13.86 3.43 5.41 2.29 8.94 3.43 10.59 3.43 1.28 0 5.02-1.23 11.23-3.68 6.21-2.46 11.12-3.56 14.74-3.3 13.38.64 23.63 5.6 30.74 14.89-12.04 7.36-17.9 17.52-17.58 30.46.33 10.02 4.1 18.25 11.32 24.67 7.21 6.43 15.68 9.94 25.4 10.55-.7 2.87-1.51 5.65-2.4 8.35zM119.22 19.01c0 7.72-2.8 14.85-8.4 21.39-5.6 6.54-12.4 10.52-20.41 11.94.13-1.28.2-2.52.2-3.73 0-7.39-2.84-14.52-8.52-21.4-5.69-6.87-12.76-11.13-21.22-12.79 1.02-1.27 2.16-2.52 3.44-3.73 5.34-4.83 11.45-7.38 18.34-7.63 8.14-.26 15.22 2.8 21.23 9.17 5.92 6.22 9.11 13.21 9.34 20.98z"/>
+                    </svg>
+                    <div class="card-label">Clients</div>
+                </section>
+
+                <section class="awards-split-card">
+                    <div class="left-split">
+                        <div class="sphere-wrapper">
+                            <div class="ribbon-sphere"></div>
+                        </div>
+                    </div>
+                    <div class="right-split">
+                        <span class="corner-arrow-dark">↗</span>
+                        <div class="stat-number">172</div>
+                        <div class="stat-label">Global Design<br>Awards.</div>
+                    </div>
+                </section>
+
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
